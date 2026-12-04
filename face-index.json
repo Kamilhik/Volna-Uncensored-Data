@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T20:55:46.133Z",
+  "checkedAt": "2026-12-04T18:48:02.008Z",
   "artist": "FACE",
   "yandexArtistId": "5330511",
   "classification": "Каталог, недоступный по решению исполнителя; отдельная категория от РКН. Поздние релизы могли не публиковаться в Яндекс Музыке.",
@@ -809,7 +809,7 @@
     },
     {
       "id": "600000001000072",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000072",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000072",
       "title": "СКРИЖАЛЬ",
       "artists": "FACE",
       "durationMs": 168542,
@@ -818,9 +818,11 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000072",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/v3xjswi8csoo"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/v3xjswi8csoo",
+        "audioSha256": "ab0eebfdacbccb3ebf008922b454f514e6dcd2521412db367c01f4a49b2a3877"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000069",
@@ -2216,7 +2218,7 @@
     },
     {
       "id": "600000001000055",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000055",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000055",
       "title": "ВОРОВАННЫЙ ВОЗДУХ",
       "artists": "FACE",
       "durationMs": 104699,
@@ -2225,13 +2227,15 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000055",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/gxtao8umhgbr"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/gxtao8umhgbr",
+        "audioSha256": "467b8f48367f6c1577dd593061ddb40c4f74cdaeec4457fe522892d9d8a0ca71"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000056",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000056",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000056",
       "title": "ЗАТОЧКА",
       "artists": "FACE",
       "durationMs": 195474,
@@ -2240,13 +2244,15 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000056",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/oskmdyxnkgxn"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/oskmdyxnkgxn",
+        "audioSha256": "2e2e9af3658bf467ab6725956bf399c0b6062a59bd7575573d0bc559d1a546c0"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000057",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000057",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000057",
       "title": "ИЗ ОКНА",
       "artists": "FACE",
       "durationMs": 201300,
@@ -2255,13 +2261,15 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000057",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/tiorgwayq39t"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/tiorgwayq39t",
+        "audioSha256": "3dd4e685f0c3e690f847443c53e1f3d43a9b7e35001d5d41b925806292ff305b"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000062",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000062",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000062",
       "title": "МОЛИТВА",
       "artists": "FACE",
       "durationMs": 157884,
@@ -2270,13 +2278,15 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000062",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/apkuxadg4fep"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/apkuxadg4fep",
+        "audioSha256": "77d0fd4734ebbda9e3e24a281d302398ff0c92fd805d82057b805429e4863dc5"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000060",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000060",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000060",
       "title": "НАШ МЕНТАЛИТЕТ",
       "artists": "FACE",
       "durationMs": 171050,
@@ -2285,13 +2295,15 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000060",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/9bkfps5gf7wa"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/9bkfps5gf7wa",
+        "audioSha256": "99f44407908d254c471adc0754bab178e2812b2d07ea7d94d5207dc19533f2e1"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000059",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000059",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000059",
       "title": "НИКАКОЙ ЛЮБВИ",
       "artists": "FACE",
       "durationMs": 182518,
@@ -2300,13 +2312,15 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000059",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/wbiqsdu9iicp"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/wbiqsdu9iicp",
+        "audioSha256": "28bbf7762cde5a52f08f874a9ad27c9e198b38005af4627ef0b88eb56d19507d"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000058",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000058",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000058",
       "title": "САЛАМ",
       "artists": "FACE",
       "durationMs": 218697,
@@ -2315,13 +2329,15 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000058",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/6sawnjirqwdn"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/6sawnjirqwdn",
+        "audioSha256": "7c0f59128f8cb99c0f0f073236c5b61c1dd7b6616c11ec3f3c2f03f72c57d54a"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000061",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000061",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000061",
       "title": "ЧЕТВЁРТЫЙ ВСАДНИК",
       "artists": "FACE",
       "durationMs": 157727,
@@ -2330,13 +2346,15 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000061",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/aa64j49acfgb"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/aa64j49acfgb",
+        "audioSha256": "1a10d47258dae47fa3870a90b2c57781292df9e0d5b2925d8e3dd95ac5114c87"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000091",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000091",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000091",
       "title": "ЮМОРИСТ",
       "artists": "FACE",
       "durationMs": 143412,
@@ -2345,9 +2363,11 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000091",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/original-motion-picture"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/original-motion-picture",
+        "audioSha256": "fa94fe685e12a65b1e0d39b70dfdfff905663e7c9924c1f1035c5054840d22f6"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600001409135718",
@@ -2615,7 +2635,7 @@
     },
     {
       "id": "600000001000161",
-      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/600000001000161",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600000001000161",
       "title": "Если рэп не даст мне денег",
       "artists": "FACE",
       "durationMs": 131104,
@@ -2624,9 +2644,11 @@
       "reason": "artist-withdrawn",
       "source": {
         "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/600000001000161",
-        "kind": "connected-catalog",
-        "metadataSource": "https://soundcloud.com/facegucci/k8fvc9tisoqx"
-      }
+        "kind": "public-upstream-catalogue-copy",
+        "metadataSource": "https://soundcloud.com/facegucci/k8fvc9tisoqx",
+        "audioSha256": "1b53dc7cccaa29d8906cf6ea64c76bef01e8d281a27315da4bdf9cc0b675a9de"
+      },
+      "codec": "mp3"
     },
     {
       "id": "600000001000163",
