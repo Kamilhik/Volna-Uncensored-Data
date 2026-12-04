@@ -1,0 +1,401 @@
+НАЙДЕННЫЕ ТРЕКИ С ПОДТВЕРЖДЁННОЙ ПОМЕТКОЙ РКН
+Дата проверки: 2026-12-03T20:47:24.945Z
+Найдено 71 отдельных ID/версий. Найдено аудио для 52.
+Проверено ID из внешних баз: 2378; каталогов исполнителей: 77; записей в этих каталогах: 20719.
+Перечень не исчерпывает все исторические удаления. Дубликаты из разных изданий сохранены с разными ID.
+Признак подтверждения: disclaimers содержит 65256e7f0ec8594f3459e3fa (трек) или 66aa55afdc3a4f20f02c2f0c (альбом) в открытом API Яндекс Музыки.
+Общая недоступность трека сама по себе не считалась блокировкой РКН.
+
+1. Блинк, Baby Melo — Улицы не спят
+   ID: 117074345 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/117074345
+   Подтверждение: https://api.music.yandex.net/tracks/117074345
+   Источник аудио: https://www.youtube.com/watch?v=Dz55QGBN6HM
+
+2. Земфира — Повесица
+   ID: 18307364 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/18307364
+   Подтверждение: https://api.music.yandex.net/tracks/18307364
+   Источник аудио: https://www.youtube.com/watch?v=e8DZAj6b8Z8
+
+3. Каста — Багаж
+   ID: 130460589 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460589
+   Подтверждение: https://api.music.yandex.net/tracks/130460589
+
+4. Каста — Владимирская Русь
+   ID: 130460588 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460588
+   Подтверждение: https://api.music.yandex.net/tracks/130460588
+
+5. Каста — Зима снится
+   ID: 130460587 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460587
+   Подтверждение: https://api.music.yandex.net/tracks/130460587
+
+6. Каста — Космос и Говно
+   ID: 130460583 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460583
+   Подтверждение: https://api.music.yandex.net/tracks/130460583
+
+7. Каста — ОбманУтый
+   ID: 130460582 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460582
+   Подтверждение: https://api.music.yandex.net/tracks/130460582
+
+8. Каста — Пионерская правда
+   ID: 130460585 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460585
+   Подтверждение: https://api.music.yandex.net/tracks/130460585
+
+9. Каста — По-разному
+   ID: 130460591 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460591
+   Подтверждение: https://api.music.yandex.net/tracks/130460591
+
+10. Каста — Священный мясокомбинат
+   ID: 130460580 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460580
+   Подтверждение: https://api.music.yandex.net/tracks/130460580
+
+11. Каста — Созвон
+   ID: 130460584 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460584
+   Подтверждение: https://api.music.yandex.net/tracks/130460584
+
+12. Каста — Ссылочка ВКонтакте
+   ID: 130460581 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460581
+   Подтверждение: https://api.music.yandex.net/tracks/130460581
+
+13. Каста — Степень ватности
+   ID: 130460586 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460586
+   Подтверждение: https://api.music.yandex.net/tracks/130460586
+
+14. Каста — Этого больше не будет
+   ID: 130460590 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/130460590
+   Подтверждение: https://api.music.yandex.net/tracks/130460590
+
+15. кис-кис — Подруга
+   ID: 50941920 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/50941920
+   Подтверждение: https://api.music.yandex.net/tracks/50941920
+
+16. Кишлак — СХИК2
+   ID: 118841438 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/118841438
+   Подтверждение: https://api.music.yandex.net/tracks/118841438
+   Источник аудио: https://www.youtube.com/watch?v=bOedSQkQ4a0
+
+17. Кишлак — Толер
+   ID: 93012515 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/93012515
+   Подтверждение: https://api.music.yandex.net/tracks/93012515
+
+18. Кишлак — Фобия
+   ID: 119057922 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/119057922
+   Подтверждение: https://api.music.yandex.net/tracks/119057922
+
+19. ЛСП — Монетка
+   ID: 34972337 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/34972337
+   Подтверждение: https://api.music.yandex.net/tracks/34972337
+
+20. Порнофильмы — Роди мне 1000 детей!
+   ID: 27737513 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/27737513
+   Подтверждение: https://api.music.yandex.net/tracks/27737513
+
+21. Порнофильмы — Ружьё
+   ID: 34552891 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/34552891
+   Подтверждение: https://api.music.yandex.net/tracks/34552891
+   Источник аудио: https://musify.club/track/pornofilmi-ruzhe-4601355
+
+22. Сектор Газа — Сельский кайф
+   ID: 17198365 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/17198365
+   Подтверждение: https://api.music.yandex.net/tracks/17198365
+   Источник аудио: https://www.youtube.com/watch?v=sO6QO-b0kYA
+
+23. УННВ — Объедки
+   ID: 80585502 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/80585502
+   Подтверждение: https://api.music.yandex.net/tracks/80585502
+
+24. УННВ — Ода под D
+   ID: 50526688 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/50526688
+   Подтверждение: https://api.music.yandex.net/tracks/50526688
+
+25. УННВ — Под землёй
+   ID: 50526689 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/50526689
+   Подтверждение: https://api.music.yandex.net/tracks/50526689
+
+26. УННВ — Правдивая
+   ID: 80585525 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/80585525
+   Подтверждение: https://api.music.yandex.net/tracks/80585525
+
+27. УННВ — Салатовый трек
+   ID: 50526694 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/50526694
+   Подтверждение: https://api.music.yandex.net/tracks/50526694
+
+28. УННВ — Свобода
+   ID: 80585510 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/80585510
+   Подтверждение: https://api.music.yandex.net/tracks/80585510
+
+29. УННВ — Секрет или тайна
+   ID: 80585517 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/80585517
+   Подтверждение: https://api.music.yandex.net/tracks/80585517
+
+30. УННВ — Фрэш
+   ID: 80585504 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/80585504
+   Подтверждение: https://api.music.yandex.net/tracks/80585504
+
+31. Baby Melo — Вверх, Вниз, Влево, Вправо
+   ID: 133174887 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/133174887
+   Подтверждение: https://api.music.yandex.net/tracks/133174887
+   Источник аудио: https://www.youtube.com/watch?v=c5EoZT4Xcbw
+
+32. Baby Melo — Капитал (prod. by Spyrofoam)
+   ID: 116424739 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/116424739
+   Подтверждение: https://api.music.yandex.net/tracks/116424739
+   Источник аудио: https://www.youtube.com/watch?v=FW8SjkanqHA
+
+33. Baby Melo — ОРВИ
+   ID: 132599809 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/132599809
+   Подтверждение: https://api.music.yandex.net/tracks/132599809
+
+34. Baby Melo — ПОКА Я ПЛАЧУ
+   ID: 126519794 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/126519794
+   Подтверждение: https://api.music.yandex.net/tracks/126519794
+   Источник аудио: https://www.youtube.com/watch?v=dcBlmlgtCt8
+
+35. Baby Melo, Джон Гарик — P Diddy
+   ID: 134575617 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/134575617
+   Подтверждение: https://api.music.yandex.net/tracks/134575617
+   Источник аудио: https://www.youtube.com/watch?v=PtgzEsp4Sr4
+
+36. Baby Melo, JojoHF — Ко мне
+   ID: 141078570 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/141078570
+   Подтверждение: https://api.music.yandex.net/tracks/141078570
+   Источник аудио: https://www.youtube.com/watch?v=Hmqvxh6CaMs
+
+37. BANG OG, Baby Melo — СКРЫТО ОТ ГЛАЗ
+   ID: 117066113 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/117066113
+   Подтверждение: https://api.music.yandex.net/tracks/117066113
+   Источник аудио: https://www.youtube.com/watch?v=ypvUH2fQXHQ
+
+38. CUPSIZE — будка
+   ID: 151855581 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/151855581
+   Подтверждение: https://api.music.yandex.net/tracks/151855581
+
+39. CUPSIZE — семнадцать ножевых
+   ID: 151855578 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/151855578
+   Подтверждение: https://api.music.yandex.net/tracks/151855578
+
+40. DJ NARODNII — Ты моя...
+   ID: 155659048 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/155659048
+   Подтверждение: https://api.music.yandex.net/tracks/155659048
+   Источник аудио: https://www.youtube.com/watch?v=COX6kiuRvFc
+
+41. DJ NARODNII, DJ LINUSIK — ТЫ МОЯ БЛЯДИНА (Bass Turbo)
+   ID: 156444416 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/156444416
+   Подтверждение: https://api.music.yandex.net/tracks/156444416
+   Источник аудио: https://www.youtube.com/watch?v=S8ErWGVpCBg
+
+42. DJ NARODNII, DJ LINUSIK — ТЫ МОЯ МРАЗОТА
+   ID: 156444404 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/156444404
+   Подтверждение: https://api.music.yandex.net/tracks/156444404
+   Источник аудио: https://www.youtube.com/watch?v=n1uDvyWNY58
+
+43. DJ NARODNII, DJ LINUSIK — ТЫ МОЯ СКОТИНА (Slowed & Reverb)
+   ID: 156444410 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/156444410
+   Подтверждение: https://api.music.yandex.net/tracks/156444410
+   Источник аудио: https://www.youtube.com/watch?v=zOKTb6XZSXo
+
+44. DJ NARODNII, DJ LINUSIK — ТЫ МОЯ ШАЛАВА (Bass Boost)
+   ID: 156444413 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/156444413
+   Подтверждение: https://api.music.yandex.net/tracks/156444413
+   Источник аудио: https://www.youtube.com/watch?v=bpKXTqdfPFc
+
+45. GONE.Fludd — ДРИПСЭТ [PROD. BY LEEZY]
+   ID: 43528294 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/43528294
+   Подтверждение: https://api.music.yandex.net/tracks/43528294
+
+46. GUF — Кто как играет
+   ID: 42498645 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/42498645
+   Подтверждение: https://api.music.yandex.net/tracks/42498645
+   Источник аудио: https://www.youtube.com/watch?v=eZZRt3Hrm3s
+
+47. GUF — Новости
+   ID: 42498659 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/42498659
+   Подтверждение: https://api.music.yandex.net/tracks/42498659
+   Источник аудио: https://www.youtube.com/watch?v=a1wFT9h9_IE
+
+48. GUF — Три нити
+   ID: 42498657 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/42498657
+   Подтверждение: https://api.music.yandex.net/tracks/42498657
+   Источник аудио: https://www.youtube.com/watch?v=GUiI4gIgeJI
+
+49. Hood Rich Luka, Baby Melo — West Georgia
+   ID: 121991193 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/121991193
+   Подтверждение: https://api.music.yandex.net/tracks/121991193
+   Источник аудио: https://www.youtube.com/watch?v=38jcm6_JDkI
+
+50. Kai Angel, 9mice — AQUAFINA
+   ID: 111402812 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/111402812
+   Подтверждение: https://api.music.yandex.net/tracks/111402812
+
+51. KSB muzic — 15
+   ID: 119689460 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/119689460
+   Подтверждение: https://api.music.yandex.net/tracks/119689460
+
+52. KSB muzic — Любовь
+   ID: 119689461 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/119689461
+   Подтверждение: https://api.music.yandex.net/tracks/119689461
+
+53. MellowBite, WormGanger — Поставщик
+   ID: 48569120 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/48569120
+   Подтверждение: https://api.music.yandex.net/tracks/48569120
+
+54. METAN, Паша Техник — Девчонки дают
+   ID: 104895820 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/104895820
+   Подтверждение: https://api.music.yandex.net/tracks/104895820
+   Источник аудио: https://www.youtube.com/watch?v=UblbHvjAjCs
+
+55. Noize MC — Кооператив «Лебединое озеро»
+   ID: 112870622 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/112870622
+   Подтверждение: https://api.music.yandex.net/tracks/112870622
+   Источник аудио: https://www.youtube.com/watch?v=qU1XzMNnjvY
+
+56. Noize MC — Не все дома
+   ID: 137292071 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/137292071
+   Подтверждение: https://api.music.yandex.net/tracks/137292071
+   Источник аудио: https://www.youtube.com/watch?v=QTui6EHinCI
+
+57. Noize MC — Страна Дождей
+   ID: 137292077 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/137292077
+   Подтверждение: https://api.music.yandex.net/tracks/137292077
+   Источник аудио: https://www.youtube.com/watch?v=PgYrf8C_C2U
+
+58. Noize MC, Монеточка — Чайлдфри
+   ID: 129100862 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/129100862
+   Подтверждение: https://api.music.yandex.net/tracks/129100862
+   Источник аудио: https://www.youtube.com/watch?v=JHC26mvSiQI
+
+59. Noize MC, Монеточка, Витя Исаев — Криокамеры
+   ID: 137292073 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/137292073
+   Подтверждение: https://api.music.yandex.net/tracks/137292073
+   Источник аудио: https://www.youtube.com/watch?v=-rLv1JOWD7U
+
+60. Noize MC, Пётр Ильич Чайковский — Кооператив «Лебединое озеро»
+   ID: 137292084 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/137292084
+   Подтверждение: https://api.music.yandex.net/tracks/137292084
+   Источник аудио: https://www.youtube.com/watch?v=He1fA2oCuRs
+
+61. Noize MC, Пётр Ильич Чайковский, ProtoCaryotes — Кооператив «Лебединое озеро» [Remix]
+   ID: 137292089 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/137292089
+   Подтверждение: https://api.music.yandex.net/tracks/137292089
+   Источник аудио: https://www.youtube.com/watch?v=TTJO--St8ok
+
+62. Serg Pappuri, Андрій Хливнюк — Ой, у лузі червона калина
+   ID: 103754992 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/103754992
+   Подтверждение: https://api.music.yandex.net/tracks/103754992
+
+63. uglystephan — Я люблю ***
+   ID: 110263527 | Аудио: внешняя база
+   Карточка: https://music.yandex.ru/track/110263527
+   Подтверждение: https://api.music.yandex.net/tracks/110263527
+
+64. WormGanger — Красный лин
+   ID: 50946669 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/50946669
+   Подтверждение: https://api.music.yandex.net/tracks/50946669
+
+65. WormGanger — Мне не нужен топ
+   ID: 50946670 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/50946670
+   Подтверждение: https://api.music.yandex.net/tracks/50946670
+
+66. WormGanger — Сироп
+   ID: 50946664 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/50946664
+   Подтверждение: https://api.music.yandex.net/tracks/50946664
+   Источник аудио: https://www.youtube.com/watch?v=oElX5Eds78g
+
+67. WormGanger — Ralph Hawaii
+   ID: 50946667 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/50946667
+   Подтверждение: https://api.music.yandex.net/tracks/50946667
+
+68. WormGanger, Молодой калуга, Baby Melo — Первый
+   ID: 127212434 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/127212434
+   Подтверждение: https://api.music.yandex.net/tracks/127212434
+   Источник аудио: https://www.youtube.com/watch?v=AmVkgXC8L4o
+
+69. WormGanger, KROKO FLEX — Fast Life
+   ID: 61481349 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/61481349
+   Подтверждение: https://api.music.yandex.net/tracks/61481349
+
+70. WormGanger, Towar, Magnum Opus — Варим лёд
+   ID: 50946665 | Аудио: подходящая полная запись пока не найдена
+   Карточка: https://music.yandex.ru/track/50946665
+   Подтверждение: https://api.music.yandex.net/tracks/50946665
+
+71. YUNG TRAPPA — Дую, нюхаю и пью
+   ID: 53590451 | Аудио: добавлено в APK
+   Карточка: https://music.yandex.ru/track/53590451
+   Подтверждение: https://api.music.yandex.net/tracks/53590451
+   Источник аудио: https://www.youtube.com/watch?v=c478_bVOGko
+
+Ограничения проверки:
+• Artist not matched exactly: Христина Соловій
+
+Яндекс публикует агрегированную статистику удалений, не полный поимённый список:
+https://yandex.ru/support/music/ru/content-requirements/transparencyreport
+Базы: https://github.com/Hazzz895/FckCensorData и https://github.com/fcensor-data/FkCensorData
+Дополнительная база: https://github.com/Iakovyt/Yandex-Music-UnCensored-Data
