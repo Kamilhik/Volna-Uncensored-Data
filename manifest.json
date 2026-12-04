@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-04T13:07:28.398Z",
+  "revision": "2026-12-04T18:04:08.361Z",
   "catalog": "catalog.json",
   "fckcensor": "list_v2.json",
   "catalogSha256": "1bc6a84ed31310a2819c4a63bd3a79627601a0413b6464bed76934eb7e90126b",
   "audioIndex": "audio-index.json",
   "trackCount": 2719,
   "faceCount": 152,
-  "hostedAudio": 172
+  "hostedAudio": 172,
+  "fckcensorSha256": "ba5b533cfe3380eb1a61f32e9d7f9a9e05be769cb8afe7bcac622ee1f78db29d"
 }
