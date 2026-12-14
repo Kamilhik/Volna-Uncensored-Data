@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T18:48:02.008Z",
+  "updatedAt": "2026-12-14T16:55:38.933Z",
   "sources": [
     {
       "name": "Volna Uncensored Data",
@@ -24362,6 +24362,26 @@
       },
       "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/600998948104163",
       "codec": "mp3"
+    },
+    {
+      "id": "69420846",
+      "title": "Фенибут",
+      "artists": "нексюша",
+      "durationMs": 163190,
+      "version": "",
+      "synthetic": false,
+      "codec": "mp3",
+      "reason": "rkn",
+      "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/69420846",
+      "source": {
+        "url": "https://neksyusha.muzsky.net/music/neksyusha-fenibut",
+        "publisher": "Muzsky",
+        "publicationType": "third-party-archive",
+        "sourceDurationMs": 163200,
+        "audioSha256": "d6b73cc2248a2a6e49864e6ceb39e7d4a418966e9204bfdfb1e326ac0555537c",
+        "performers": "нексюша"
+      },
+      "availabilityEvidence": "https://api.music.yandex.net/tracks/69420846"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T20:47:24.945Z",
+  "checkedAt": "2026-12-14T16:55:38.933Z",
   "coverage": {
     "catalogIds": 2378,
     "artists": [
@@ -548,8 +548,8 @@
     "exhaustive": false,
     "reclassifiedCachedResponses": true
   },
-  "count": 71,
-  "withAudio": 52,
+  "count": 72,
+  "withAudio": 53,
   "tracks": [
     {
       "id": "117074345",
@@ -2649,6 +2649,35 @@
         "https://api.music.yandex.net/artists/3325756/tracks?page=0&page-size=500",
         "https://api.music.yandex.net/tracks/53590451"
       ]
+    },
+    {
+      "id": "69420846",
+      "title": "Фенибут",
+      "version": "",
+      "artists": "нексюша",
+      "durationMs": 163190,
+      "albums": [
+        {
+          "id": "25735359",
+          "title": "Фенибут"
+        }
+      ],
+      "available": false,
+      "disclaimers": [
+        "modal:65256e7f0ec8594f3459e3fa",
+        "modal",
+        "explicit",
+        "exclamationIcon:671a23afcec5646906723a52",
+        "descriptionText:67370c8e13b92b0a60256675"
+      ],
+      "confirmedBy": "Yandex RKN disclaimer 65256e7f0ec8594f3459e3fa",
+      "checkedAt": "2026-12-14T16:36:10.918Z",
+      "audio": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/69420846",
+      "sources": [
+        "https://api.music.yandex.net/tracks/69420846",
+        "https://api.music.yandex.net/albums/25735359/with-tracks"
+      ],
+      "officialRelease": "https://music.apple.com/ru/album/%D1%84%D0%B5%D0%BD%D0%B8%D0%B1%D1%83%D1%82/1833567636?i=1833567642"
     }
   ],
   "failures": [
