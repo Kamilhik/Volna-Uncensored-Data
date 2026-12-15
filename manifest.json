@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-14T16:55:38.933Z",
+  "revision": "2026-12-15T16:39:42.855Z",
   "catalog": "catalog.json",
   "fckcensor": "list_v2.json",
-  "catalogSha256": "5a5dcca748441c7612df6586015f3822bff904adbc34a0f8c4466b70d4e0dd46",
+  "catalogSha256": "e46dac65c5d0b03f17d645f972f6220f33e390d79215160b1a57ab354a715390",
   "audioIndex": "audio-index.json",
   "trackCount": 2720,
   "faceCount": 152,
   "hostedAudio": 184,
-  "fckcensorSha256": "f072ae694f561b13d73094c6a09c00c21ee9b56b6b3b8da5494e0f5225c5b130",
+  "fckcensorSha256": "cc0bfaedc8c9b54016446d754e5905572e2cec9158630aad0bc2d0e930586687",
   "artworkCount": 35,
   "facePopularityCount": 138
 }

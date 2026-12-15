@@ -3068,15 +3068,16 @@
     },
     {
       "id": "69420846",
-      "bytes": 3917997,
-      "sha256": "d6b73cc2248a2a6e49864e6ceb39e7d4a418966e9204bfdfb1e326ac0555537c",
+      "bytes": 3933548,
+      "sha256": "6a66d2c12d5b4222598643a896fb1087c7173a3ff657baff890341002ab7dd52",
       "codec": "mp3",
       "source": {
-        "url": "https://neksyusha.muzsky.net/music/neksyusha-fenibut",
-        "publisher": "Muzsky",
+        "url": "https://www.youtube.com/watch?v=jEW-hBstoxU",
+        "publisher": "RMU | Russian Music Uncensored",
         "publicationType": "third-party-archive",
-        "sourceDurationMs": 163200,
-        "audioSha256": "d6b73cc2248a2a6e49864e6ceb39e7d4a418966e9204bfdfb1e326ac0555537c",
+        "version": "uncensored",
+        "sourceDurationMs": 163840,
+        "audioSha256": "6a66d2c12d5b4222598643a896fb1087c7173a3ff657baff890341002ab7dd52",
         "performers": "нексюша"
       }
     }
