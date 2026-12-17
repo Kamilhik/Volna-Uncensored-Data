@@ -396,7 +396,7 @@
    ID: 69420846 | Аудио: внешняя база
    Карточка: https://music.yandex.ru/album/25735359/track/69420846
    Подтверждение: https://api.music.yandex.net/tracks/69420846
-   Источник аудио: https://www.youtube.com/watch?v=jEW-hBstoxU (архивная версия без цензуры)
+   Источник аудио: https://soundcloud.com/arina-818459849/neksyusha-fenibut-bez-czenzury (версия без цензуры)
 
 Ограничения проверки:
 • Artist not matched exactly: Христина Соловій

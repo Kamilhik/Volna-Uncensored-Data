@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:39:42.855Z",
+  "updatedAt": "2026-12-17T16:56:23.076Z",
   "sources": [
     {
       "name": "Volna Uncensored Data",
@@ -24374,12 +24374,12 @@
       "reason": "rkn",
       "url": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/tracks/69420846",
       "source": {
-        "url": "https://www.youtube.com/watch?v=jEW-hBstoxU",
-        "publisher": "RMU | Russian Music Uncensored",
+        "url": "https://soundcloud.com/arina-818459849/neksyusha-fenibut-bez-czenzury",
+        "publisher": "SoundCloud · arina-818459849",
         "publicationType": "third-party-archive",
         "version": "uncensored",
-        "sourceDurationMs": 163840,
-        "audioSha256": "6a66d2c12d5b4222598643a896fb1087c7173a3ff657baff890341002ab7dd52",
+        "sourceDurationMs": 163223,
+        "audioSha256": "8fcacf1000adda173e432b506787923866585dc26118474d6842635851ee646b",
         "performers": "нексюша"
       },
       "availabilityEvidence": "https://api.music.yandex.net/tracks/69420846"
